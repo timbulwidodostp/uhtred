@@ -1,4 +1,15 @@
-D 'DEA': Data envelopment analysis
+D 'uhtred': Flexible multivariate mixed-effects survival analysis Use uhtred With STATA 19
 D
-F dea.ado
-F dea.sthlp
+F luhtred.mlib
+F stuhtred.ado
+F uhtred.ado
+F uhtred.sthlp
+F uhtred_ereturn.ado
+F uhtred_estimation.sthlp
+F uhtred_model_options.sthlp
+F uhtred_models.sthlp
+F uhtred_p.ado
+F uhtred_parse.ado
+F uhtred_postestimation.sthlp
+F uhtred_rcs.ado
+F uhtred_reporting.sthlp
