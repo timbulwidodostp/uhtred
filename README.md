@@ -1,6 +1,8 @@
 # uhtred
 Flexible multivariate mixed-effects survival analysis Use uhtred With STATA 19
 
+https://www.youtube.com/watch?v=b6FL-o35prg
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
